@@ -47,7 +47,7 @@ Inventory Toko Roti adalah aplikasi web untuk mengelola data penjualan Roti berg
 
   
 ## Database
-- Nama Database: db_inventory
+- Nama Database: db_inventori
 - Nama Tabel: inventory
 
 ## Cara Menjalankan
