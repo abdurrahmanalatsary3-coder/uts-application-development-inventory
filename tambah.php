@@ -148,7 +148,7 @@ function validasiForm() {
 }
 </script>
 <footer class="footer">
-    © 2026 Inventori Kalla - Ujian Tengah Semester Application Development
+    © 2026 Inventori Toko Roti - Ujian Tengah Semester Application Development
 </footer>
 
 </body>

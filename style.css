@@ -260,4 +260,54 @@ h3, h4 {
     .table {
         min-width: 650px;
     }
+
+/* RESPONSIVE MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        font-size: 13px;
+    }
+
+    .container {
+        width: 95%;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .home-card {
+        padding: 18px;
+    }
+
+    .home-card h1 {
+        font-size: 20px;
+    }
+
+    .page-title {
+        font-size: 19px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .form-control {
+        width: 100%;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .footer {
+        font-size: 11px;
+        padding: 15px 8px;
+    }
+
+    .btn {
+        margin-bottom: 4px;
+    }
 }
+
+}
+

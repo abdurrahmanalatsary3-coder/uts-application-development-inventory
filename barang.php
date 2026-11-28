@@ -106,7 +106,7 @@ if (mysqli_num_rows($query) > 0):
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <footer class="footer">
-    © 2026 Inventori Kalla - Ujian Tengah Semester Application Development
+    © 2026 Inventori Toko Roti - Ujian Tengah Semester Application Development
 </footer>
 </body>
 </html>
