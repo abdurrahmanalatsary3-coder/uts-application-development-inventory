@@ -1,8 +1,7 @@
-
 # INVENTORY TOKO ROTI
 
 ## Deskripsi
-Inventory Toko Roti adalah aplikasi web untuk mengelola data inventori barang, mulai dari menambah, menampilkan, mengedit, hingga menghapus data barang.
+Inventory Toko Roti adalah aplikasi web untuk mengelola data penjualan Roti bergizi, mulai dari menambah, menampilkan, mengedit, hingga menghapus data penjualan Roti bergizi.
 
 ## Teknologi
 - HTML
@@ -46,6 +45,7 @@ Inventory Toko Roti adalah aplikasi web untuk mengelola data inventori barang, m
 
 10. Aplikasi Inventory Toko Roti siap digunakan.
 
+  
 ## Database
 - Nama Database: db_inventory
 - Nama Tabel: inventory
