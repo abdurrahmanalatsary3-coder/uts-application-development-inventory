@@ -31,14 +31,14 @@ Inventory Toko Roti adalah aplikasi web untuk mengelola data penjualan Roti berg
 2. Aktifkan Apache dan MySQL.
 3. Clone atau salin folder project ke direktori `C:\xampp\htdocs\`.
 4. Buka phpMyAdmin melalui `http://localhost/phpmyadmin`.
-5. Buat database dengan nama `db_inventory`.
-6. Pilih database `db_inventory`, lalu klik menu **Import**.
-7. Import file `inventori_kalla.sql`.
+5. Buat database dengan nama `db_inventori`.
+6. Pilih database `db_inventori`, lalu klik menu **Import**.
+7. Import file `inventory_tokoroti.sql`.
 8. Pastikan konfigurasi database pada file `koneksi.php` sesuai:
    - Host: `localhost`
    - Username: `root`
    - Password: (kosong, sesuai konfigurasi XAMPP)
-   - Database: `db_inventory`
+   - Database: `db_inventori`
 9. Buka browser dan akses:
 
    `http://localhost/inventori_tokoroti/`
