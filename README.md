@@ -18,6 +18,32 @@ Inventory Toko Roti adalah aplikasi web untuk mengelola data penjualan Roti berg
 - Menghapus data barang
 - Validasi input data
 
+## Kebutuhan Sistem
+- XAMPP (Apache dan MySQL).
+- PHP.
+- MySQL.
+- Web browser 
+- Visual Studio Code
+- Koneksi internet 
+
+## Instalasi
+1. Install dan jalankan XAMPP.
+2. Aktifkan Apache dan MySQL.
+3. Clone atau salin folder project ke direktori `C:\xampp\htdocs\`.
+4. Buka phpMyAdmin melalui `http://localhost/phpmyadmin`.
+5. Buat database dengan nama `db_inventory`.
+6. Pilih database `db_inventory`, lalu klik menu **Import**.
+7. Import file `inventory_tokoroti.sql`.
+8. Pastikan konfigurasi database pada file `koneksi.php` sesuai:
+   - Host: `localhost`
+   - Username: `root`
+   - Password: (kosong, sesuai konfigurasi XAMPP)
+   - Database: `db_inventory`
+9. Buka browser dan akses:
+
+   `http://localhost/inventori_tokoroti/`
+
+10. Aplikasi Inventory Toko Roti siap digunakan.
 ## Database
 - Nama Database: db_inventory
 - Nama Tabel: inventory
