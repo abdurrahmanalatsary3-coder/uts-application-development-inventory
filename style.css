@@ -1,0 +1,263 @@
+
+/* =================================
+   INVENTORI KALLA - MAIN STYLESHEET
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F6F7F9;
+    color: #343A40;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background-color: #176B46 !important;
+    min-height: 55px;
+    padding: 10px 0;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.navbar .container {
+    max-width: 900px;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.navbar .nav-link {
+    color: rgba(255,255,255,0.75) !important;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: white !important;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 900px;
+}
+
+/* HOME CARD */
+
+.home-card {
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-left: 5px solid #D5A51C;
+    border-radius: 7px;
+    padding: 25px;
+    margin-top: 17px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.05);
+}
+
+.home-card h1,
+.home-card h2,
+.home-card h3 {
+    color: #287F5C;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.home-card p {
+    color: #626970;
+    line-height: 1.7;
+}
+
+/* PAGE TITLE */
+
+h3, h4 {
+    color: #287F5C;
+    font-weight: 600;
+}
+
+.page-title {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* CARD / FORM */
+
+.card {
+    border: 1px solid #E5E7EB;
+    border-radius: 7px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.05) !important;
+    overflow: hidden;
+}
+
+.card-header {
+    background-color: #176B46 !important;
+    color: white !important;
+    border: none;
+    padding: 16px 20px;
+}
+
+.card-header h4 {
+    color: white;
+    font-size: 17px;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+/* INPUT */
+
+.form-label {
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 7px;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #D5D9DE;
+    border-radius: 5px;
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 0.15rem rgba(25,135,84,0.15);
+}
+
+/* BUTTON */
+
+.btn {
+    border-radius: 5px;
+    padding: 8px 13px;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.btn-dark,
+.btn-success {
+    background-color: #198754 !important;
+    border-color: #198754 !important;
+    color: white !important;
+}
+
+.btn-dark:hover,
+.btn-success:hover {
+    background-color: #146C43 !important;
+    border-color: #146C43 !important;
+}
+
+.btn-outline-dark {
+    color: #198754 !important;
+    border-color: #198754 !important;
+}
+
+.btn-outline-dark:hover {
+    color: white !important;
+    background-color: #198754 !important;
+}
+
+.btn-warning {
+    background-color: #D5A51C;
+    border-color: #D5A51C;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #DC3545;
+    border-color: #DC3545;
+}
+
+.btn-secondary {
+    background-color: #6C757D;
+}
+
+/* TABLE */
+
+.table-responsive {
+    background-color: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 7px;
+    overflow-x: auto;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.04);
+}
+
+.table {
+    margin-bottom: 0;
+    background-color: white;
+    font-size: 13px;
+}
+
+.table thead th {
+    background-color: #176B46 !important;
+    color: white !important;
+    font-weight: 600;
+    padding: 13px 12px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #F8FAF9;
+}
+
+.table tbody tr:hover > * {
+    background-color: #EDF6F0;
+}
+
+/* ALERT */
+
+.alert {
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+.footer {
+    margin-top: 25px;
+    padding: 18px 10px;
+    border-top: 1px solid #E0E3E7;
+    color: #777;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .container {
+        width: 94%;
+    }
+
+    .home-card {
+        padding: 20px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+
+    .page-title {
+        font-size: 19px;
+    }
+
+    .table {
+        min-width: 650px;
+    }
+}
