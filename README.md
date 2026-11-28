@@ -20,11 +20,11 @@ Inventory Toko Roti adalah aplikasi web untuk mengelola data penjualan Roti berg
 
 ## Kebutuhan Sistem
 - XAMPP (Apache dan MySQL).
-- PHP 8.0 atau lebih baru.
-- MySQL atau MariaDB.
-- Web browser (Google Chrome, Firefox, atau sejenisnya).
+- PHP 
+- MySQL 
+- Web browser 
 - Visual Studio Code (untuk mengedit kode program).
-- Koneksi internet untuk memuat Bootstrap CDN.
+- Koneksi internet 
 
 ## Instalasi
 1. Install dan jalankan XAMPP.
